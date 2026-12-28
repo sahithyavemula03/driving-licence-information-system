@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.hypothesis/
+venv/
+.venv/
+*.db
+.env
+.env.*
+.kiro/
+test_output.txt
